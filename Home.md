@@ -43,6 +43,3 @@ Server:
 Client:
 - Collegamento al server
 - Inoltro del messaggio ottenuto da input
-
-
-# **Controllate se va bene e casomai aggiungete**
