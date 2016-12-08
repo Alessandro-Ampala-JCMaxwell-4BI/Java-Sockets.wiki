@@ -11,8 +11,13 @@ Infine, ma solo se non costa molto e se è fattibile, ci piacerebbe poter creare
   
 
 # **Domande poste al cliente:**
-Devi scrivere qui le domande, Gerardo.
-Fai in modo che siano pertinenti mi raccomando
+Riguardo alla parte dove si vogliono mandare informazioni al capo e lui risponde 
+volete anche avere la possibilità magari di inviare file o altre cose oltre ai messaggi?
+Riguardo invece alla parte dove ogni dipendente ha un proprio nickname 
+volete una specie di pagina iniziale dove ogni dipendente prima di iniziare a usare questo programma si registri scegliendo un suo nick name?
+E inoltre volete anche che questo nickname si possa magari cambiare in futuro?
+Per la parte della chat di gruppo volete che ci sia sempre la possibilità di inviare file e altro oltre ai messaggi?
+E inoltre che ci sia un amministratore (o più) che gestisca lui la chat e si occupa di aggiungere o eliminare dipendenti dal gruppo?
 
 # **Specifiche ESTERNE per (Non so cosa mettere: il prof nel suo modello ha messo VERSIONE 1, ma nel nostro caso? scrivete le vostre versioni e commentiamole)**
 
