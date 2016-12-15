@@ -11,10 +11,9 @@ Infine, ma solo se non costa molto ed è fattibile, ci piacerebbe poter creare d
   
 
 # **Domande poste al cliente:**
-- Si vuole anche avere la possibilità di inviare file o altre cose oltre ai messaggi? Risposta: ci piacerebbe inviare qualsiasi cosa.
-- Si vuole tipo di pagina iniziale dove ogni dipendente prima di iniziare a usare questo programma si registri scegliendo un suo nick name? Risposta: si sarebbe comodo una pagina di login.
+- Si vuole una richiesta in cui ogni dipendente prima di iniziare a usare questo programma scelga un suo nick name? Risposta: si, sarebbe comodo.
 - Si vuole anche inoltre che questo nickname si possa magari cambiare in futuro? Risposta: si, non sarebbe male.
-- Si vuole che ci sia sempre la possibilità di inviare file e altro oltre ai messaggi anche nelle chat di gruppo? Risposta: si certo.
+- Si vuole che ci sia la possibilità di mantenere il gruppo intatto se tutti si scollegano? no, non ci interessa questa funzione.
 - Si vuole inoltre che ci sia un amministratore (o più) che gestisca lui il gruppo e si occupa di aggiungere o eliminare dipendenti dal gruppo? Risposta: no, ci piacerebbe che tutti possano gestire il gruppo come meglio credono anche per non scaricare il lavoro tutto su una persona.
 
 # **Specifiche ESTERNE**
