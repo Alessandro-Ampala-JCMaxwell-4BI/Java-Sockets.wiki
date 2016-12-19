@@ -35,7 +35,7 @@ Infine, ma solo se non costa molto ed è fattibile, ci piacerebbe poter creare d
 - I due software verranno sviluppati con il linguaggio JAVA
 - Si useranno dei **Thread** per permettere al server di ascoltare contemporaneamente più dipendenti
 - Si useranno diverse classi, minimo due (Server e Client), per realizzare il progetto
-- Per i gruppi si useranno degli **Array** come struttura dati 
+- Per i gruppi si useranno degli **ArrayList** come struttura dati 
 
 # **Architettura**
 
