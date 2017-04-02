@@ -6,14 +6,14 @@ Infine, ma solo se non costa molto ed è fattibile, ci piacerebbe poter creare d
 
 ### Versione 1: Sarà composta da due programmi, uno per i dipendenti, uno per il capo con funzioni di comunicazione base. Darà inoltre la possibilità al client di scegliere un nickname.
 ### Versione 2: Avrà la possibilità di inviare comandi al server e potrà visualizzare il nome del dipendente che trasmette.
-### Versione 3: (Opzionale) Avrà la possibilità di creare gruppi con un argomento di discussione, chi entra potrà invitare altri dipendenti e si potrà anche uscire.
+### Versione 3: (Opzionale) Avrà la possibilità di creare gruppi con un argomento di discussione e si potrà anche uscire.
   
   
 
 # **Domande poste al cliente:**
 - Si vuole una richiesta in cui ogni dipendente prima di iniziare a usare questo programma scelga un suo nick name? Risposta: si, sarebbe comodo.
 - Si vuole anche inoltre che questo nickname si possa magari cambiare in futuro? Risposta: si, non sarebbe male.
-- Si vuole che ci sia la possibilità di mantenere il gruppo intatto se tutti si scollegano? no, non ci interessa questa funzione.
+- Si vuole che ci sia la possibilità di mantenere il gruppo intatto se tutti si scollegano? si, ci interesserebbe.
 - Si vuole inoltre che ci sia un amministratore (o più) che gestisca lui il gruppo e si occupa di aggiungere o eliminare dipendenti dal gruppo? Risposta: no, ci piacerebbe che tutti possano gestire il gruppo come meglio credono anche per non scaricare il lavoro tutto su una persona.
 
 # **Specifiche ESTERNE**
@@ -35,7 +35,7 @@ Infine, ma solo se non costa molto ed è fattibile, ci piacerebbe poter creare d
 - I due software verranno sviluppati con il linguaggio JAVA
 - Si useranno dei **Thread** per permettere al server di ascoltare contemporaneamente più dipendenti
 - Si useranno diverse classi, minimo due (Server e Client), per realizzare il progetto
-- Per i gruppi si useranno degli **ArrayList** come struttura dati 
+- Per i gruppi si useranno degli **ArrayList** di oggetti GroupClass come struttura dati, quest'ultimo scomposto in un ArrayList di **SocketWorker** e due stringhe: NomeGruppo e argomento.
 
 # **Architettura**
 
@@ -47,6 +47,8 @@ Infine, ma solo se non costa molto ed è fattibile, ci piacerebbe poter creare d
 
 Server: 
 - Ascolto Client
+- Inoltro messaggi dei gruppi
+- Fornire la funzione richiesta con comandi speciali (es. listaUtenti)
 - Visualizzazione su schermo del messaggio ricevuto
 
 Client:
