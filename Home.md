@@ -1,4 +1,4 @@
-#**Richiesta del cliente**
+**Richiesta del cliente**
 Siamo un'azienda molto grande che richiede un programma per la comunicazione a distanza all'interno della nostra sede.
 Ci piacerebbe poter comunicare in modo rapido al nostro capo quando è stato eseguito un lavoro. Il programma deve essere composto da due parti, la parte di programma per i dipendenti, dove possiamo inviare le informazioni al capo e la parte di programma solo per il capo che deve almeno ricevere ciò che abbiamo inviato, sarebbe anche utile la possibilità  di poter inviare comandi al programma del capo per ottenere diverse informazione che ci possono tornare utili, un esempio può essere un comando che dica che dipendenti sono nel programma.
 Un altra funzione che può tornarci utile è la visualizzazione del nome di chi ha mandato il messaggio, pensavamo inizialmente di usare dei nickname, in questo modo il capo poteva identificarci tutti senza nessuno sforzo.
